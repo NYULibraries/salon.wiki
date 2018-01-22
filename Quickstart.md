@@ -21,7 +21,7 @@ curl -X POST \
 ### Response
 ```json
 {
-    "access_token": "ACCES_TOKEN_FOR_THIS_SESSION",
+    "access_token": "ACCESS_TOKEN_FOR_THIS_SESSION",
     "created_at": 1234567890,
     "expires_in": 7200,
     "token_type": "bearer"
