@@ -13,3 +13,5 @@ $ bundle exec unicorn -c unicorn.rb -E ENVIRONMENT_NAME
 ```
 
 to start `permalinks`.
+
+### [Swagger](Swagger)
