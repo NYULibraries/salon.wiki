@@ -38,7 +38,7 @@ Once you have the access token from Login, you can use that to access [the API](
 #!/bin/sh
 
 curl -H "Content-Type: application/json" \
-  -H "Authorization: Bearer ACCES_TOKEN_FOR_THIS_SESSION" \
+  -H "Authorization: Bearer ACCESS_TOKEN_FOR_THIS_SESSION" \
    -X POST \
   https://persistent.library.nyu.edu/create_empty_resource -v
 ```
