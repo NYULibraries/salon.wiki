@@ -32,8 +32,8 @@ Create a `secrets.env` file with the following values pulled from Login Dev:
 
 ```
 # secrets.env
-TEST_CLIENT_ID
-TEST_CLIENT_SECRET
+TEST_CLIENT_ID={SALON_TEST_CLIENT_ID}
+TEST_CLIENT_SECRET={SALON_TEST_CLIENT_SECRET}
 ```
 
 And comment out the `environment` overrides in the `docker-compose.yml`:
